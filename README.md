@@ -20,7 +20,7 @@
 > Ce dépôt présente un **aperçu visuel et architectural** de l'orchestrateur IA souverain **JARVIS (Stark Mark-VII FUI)** développé au sein de l'Atelier **0xCyberLiTech**.
 > L'étude d'ingénierie complète, les schémas de pipeline et le blueprint matériel détaillé sont publiés sur le portail officiel :
 > - [**Livre Blanc R&D : Architecture Cognitive & Temps Réel JARVIS**](https://0xcyberlitech.com/jarvis-rd.html)
-> - [**Blueprint Matériel : Station IA RTX 5080 Blackwell & Topologie Proxmox**](https://0xcyberlitech.com/blueprint-jarvis.html)
+> - [**Blueprint Logiciel & Démo Cinéma Holo 3D V3.8 (HD 1080p · 7m07)**](https://0xcyberlitech.com/blueprint-jarvis.html)
 
 ---
 
@@ -29,9 +29,9 @@
 
 <div align="center">
 
-[![Poste de Commandement JARVIS Stark Mark-VII FUI](assets/jarvis-dialogue-core.png)](https://0xcyberlitech.com/jarvis-rd.html)
+[![Tunnel Kill Chain 6 Arches — Interface Holographique JARVIS à Coquille HUD Vectorielle](assets/jarvis-holo-killchain.png)](https://0xcyberlitech.com/blueprint-jarvis.html#bp-holo3d)
 
-*Interface holographique Stark Mark-VII FUI en production locale : réacteur central d'inférence, télémétrie GPU Blackwell en temps réel, matrice vocale WebRTC et couplage natif avec le SOC Cockpit.*
+*Interface holographique 3D souveraine à **coquille HUD avionique 100 % vectorielle** (SVG pur, netteté 4K & confort basse vision 1/10e) : Tunnel Kill Chain 6 Arches en verre borosilicate, Faisceau à Neutrons et télémétrie SOC 1:1 — [voir la Démo Cinéma V3.8 en HD 1080p sur 0xcyberlitech.com](https://0xcyberlitech.com/blueprint-jarvis.html#bp-holo3d).*
 
 </div>
 
@@ -42,18 +42,18 @@
 
 | Pilier Architectural | Spécification en Production | Approfondissement |
 |:---|:---|:---:|
-| **01 · Souveraineté Matérielle** | Inférence **100 % locale** sur GPU **NVIDIA GeForce RTX 5080 (16 Go GDDR7 Blackwell)** + LLM **Qwen 3.5 9B**. Zéro octet transmis vers des API cloud externes. | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Blueprint RTX 5080" />](https://0xcyberlitech.com/blueprint-jarvis.html) |
-| **02 · Fast-Path Déterministe (`< 200 ms`)** | Bipartition stricte **SOC (Cyberdéfense)** / **Infogérance (Proxmox, Réseau, NAS)**. Les métriques d'état sont résolues par le code machine en `< 200 ms` avec **zéro hallucination LLM**. | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Dossier R&D JARVIS" />](https://0xcyberlitech.com/jarvis-rd.html) |
-| **03 · Boucle Vocale Duplex & Vision** | Transcription **Faster-Whisper** (`int8_float16`), synthèse neurale **Antoine HD** (moteur natif Windows MCI sans latence navigateur) et analyse multimodale. | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Dossier R&D JARVIS" />](https://0xcyberlitech.com/jarvis-rd.html) |
-| **04 · Mémoire Hermès & Pont MCP** | Persistance **SQLite WAL**, indexation vectorielle **RAG** (`SQLite-vec` & `qwen3-embedding:4b`) et serveur **MCP natif (22 outils)** en lecture seule stricte. | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Dossier R&D JARVIS" />](https://0xcyberlitech.com/jarvis-rd.html) |
+| **01 · Triple LLM Plug &amp; Play (dont MoE)** | Inférence **100 % locale** sur **NVIDIA RTX 5080 (16 Go GDDR7)** avec sélecteur 3 profils &amp; bandes **VRAM GPU / RAM CPU** : **Qwen 3.5 9B** (GPU), **Ministral 3 14B** (défaut GPU) et **Gemma 4 26B MoE** (`llama-server` hybride GPU+RAM). | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Blueprint RTX 5080" />](https://0xcyberlitech.com/blueprint-jarvis.html#bp-cognitive) |
+| **02 · Fast-Path Déterministe (`< 50 ms`)** | **56 règles dynamiques** (SOC, Proxmox, NAS, **Falco `modern_ebpf` EDR**, **Zabbix 8.0 LTS MCP sur `piOS`**) résolues par code machine direct en `< 50 ms` avec **zéro hallucination LLM**. | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Dossier R&D JARVIS" />](https://0xcyberlitech.com/blueprint-jarvis.html#bp-determinism) |
+| **03 · Interface Holo 3D &amp; Boucle Vocale** | **10 scènes 3D WebGL** habillées d'une **coquille HUD 100 % vectorielle**, transcription **Faster-Whisper** (`int8_float16`) et synthèse neurale **Antoine HD** (moteur natif Windows MCI). | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Holo 3D & Démo V3.8" />](https://0xcyberlitech.com/blueprint-jarvis.html#bp-holo3d) |
+| **04 · 2 Mondes Hermès &amp; Pont MCP** | Chambre 1 (**RAG hybride SQLite BM25 + `qwen3-embedding:4b`**), Chambre 2 (mémoire épisodique `holo_omnimode`), serveur **MCP natif (22 outils R/O)** et tunnel **Zabbix 8 MCP 24/7**. | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Dossier R&D JARVIS" />](https://0xcyberlitech.com/jarvis-rd.html) |
 
 ```mermaid
 flowchart LR
-    MIC["[STT] Entree Audio WebRTC<br/>Faster-Whisper STT"] --> ROUTER["[ROUTER] Routeur Deterministe<br/>Fast-Path < 200 ms"]
-    ROUTER -->|"Etat SOC / Infra (0 LLM)"| COLLECT["[SONDES] Sondes Read-Only<br/>SOC · Proxmox · NAS"]
-    ROUTER -->|"Requete Cognitive"| LLM["[LLM] Qwen 3.5 9B Local<br/>RTX 5080 16 Go Blackwell"]
-    LLM <--> RAG["[RAG] Memoire Hermes<br/>SQLite WAL + RAG Vectoriel"]
-    COLLECT --> TTS["[TTS] Synthese Antoine HD<br/>Sortie Audio Directe"]
+    MIC["[STT] Entree Audio WebRTC<br/>Faster-Whisper STT"] --> ROUTER["[ROUTER] Arbitre Deterministe<br/>56 Regles < 50 ms"]
+    ROUTER -->|"Etat SOC / Infra / Zabbix 8"| COLLECT["[SONDES] Read-Only<br/>SOC · Falco eBPF · Proxmox · Zabbix 8 MCP"]
+    ROUTER -->|"Requete Cognitive"| LLM["[LLM] Triple LLM Plug & Play<br/>Qwen 9B / Ministral 14B / Gemma 4 26B MoE"]
+    LLM <--> RAG["[RAG] 2 Mondes Hermes<br/>Chambre 1 RAG + Chambre 2 Episodique"]
+    COLLECT --> TTS["[TTS] Synthese Antoine HD + Holo 3D<br/>Coquille HUD Vectorielle (10 Scenes)"]
     LLM --> TTS
 ```
 
@@ -64,15 +64,15 @@ flowchart LR
 
 <div align="center">
 
-| **Grille Synoptique 3D & Orchestration** | **Télémétrie GPU RTX 5080 Blackwell** |
+| **Bastion 3D · Carte Mère Vectorielle &amp; Falco eBPF** | **Bâtiment 3D Synoptique Vivant (AST 690/690)** |
 |:---:|:---:|
-| [![Synoptique 3D](assets/jarvis-synoptic-3d-grid.png)](https://0xcyberlitech.com/jarvis-rd.html) | [![Monitoring GPU](assets/jarvis-monitoring-gpu.png)](https://0xcyberlitech.com/blueprint-jarvis.html) |
-| *Cartographie temps réel des flux cognitifs, du bus MCP et des sondes d'infrastructure.* | *Suivi granulaire VRAM GDDR7, température, latence d'inférence Qwen 3.5 9B et charge CUDA.* |
+| [![Bastion 3D](assets/jarvis-holo-bastion.png)](https://0xcyberlitech.com/blueprint-jarvis.html#bp-holo3d) | [![Synoptique 3D Vivant](assets/jarvis-holo-synoptic.png)](https://0xcyberlitech.com/blueprint-jarvis.html#bp-holo3d) |
+| *Ligne de défense en profondeur (DEFCON 4 → 1), agents noyau Falco `modern_ebpf` et orchestrateur SOAR.* | *Radiographie AST temps réel des 690/690 modules Python/JS (22 blocs, 0 cycle, sceau SHA-256).* |
 
-| **Convergence Infogérance & Sas d'Alertes SOC** | **Mémoire Hermès & Apprentissage Continu** |
+| **Réacteur 3D · Salle des Machines &amp; Arcs Tesla** | **Cortex 3D Bi-Hémisphérique &amp; Résonance Tokens** |
 |:---:|:---:|
-| [![Convergence SOC](assets/jarvis-infog-sas-convergence.png)](https://0xcyberlitech.com/jarvis-rd.html) | [![Mémoire Hermès](assets/jarvis-hermes-apprentissage.png)](https://0xcyberlitech.com/jarvis-rd.html) |
-| *Corrélation unifiée des 4 VMs Proxmox VE, du routeur critique, du NAS et des alertes SOC.* | *Indexation vectorielle RAG, graphe de connaissances SQLite WAL et auto-vérification.* |
+| [![Réacteur 3D](assets/jarvis-holo-reactor.png)](https://0xcyberlitech.com/blueprint-jarvis.html#bp-holo3d) | [![Cortex 3D](assets/jarvis-holo-cortex.png)](https://0xcyberlitech.com/blueprint-jarvis.html#bp-holo3d) |
+| *8 colonnes borosilicate temps réel (VRAM, RAG Hermès, Proxmox, NAS, SOC, Fibre 10G, Thermique).* | *186 neurones, 32 fibres calleuses directionnelles, aire de Broca FFT voix et résonance GPU RTX 5080.* |
 
 </div>
 
