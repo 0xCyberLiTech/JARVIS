@@ -31,7 +31,7 @@
 
 [![Tunnel Kill Chain 6 Arches — Interface Holographique JARVIS à Coquille HUD Vectorielle](assets/jarvis-holo-killchain.png)](https://0xcyberlitech.com/blueprint-jarvis.html#bp-holo3d)
 
-*Interface holographique 3D souveraine à **coquille HUD avionique 100 % vectorielle** (SVG pur, netteté 4K & confort basse vision 1/10e) : Tunnel Kill Chain 6 Arches en verre borosilicate, Faisceau à Neutrons et télémétrie SOC 1:1 — [voir la Démo Cinéma V3.8 en HD 1080p sur 0xcyberlitech.com](https://0xcyberlitech.com/blueprint-jarvis.html#bp-holo3d).*
+*Interface holographique 3D souveraine à **coquille HUD avionique 100 % vectorielle** (SVG pur, netteté 4K & confort basse vision haute lisibilité) : Tunnel Kill Chain 6 Arches en verre borosilicate, Faisceau à Neutrons et télémétrie SOC 1:1 — [voir la Démo Cinéma V3.8 en HD 1080p sur 0xcyberlitech.com](https://0xcyberlitech.com/blueprint-jarvis.html#bp-holo3d).*
 
 </div>
 
